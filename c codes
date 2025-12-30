@@ -1,0 +1,187 @@
+6
+git clone:- copy an existing remote repository to your local machine (Creates a local copy of a remote repository)
+git pull:- to update your local repository with latest change from remote repository (Synchronizes your local branch with the remote branch)
+git push:- upload your local commits to remote repository (Sends your local branch commits to the remote branch)
+git merge:- 2 branches to one branch
+
+mkdir pullexam
+cd pullexam
+ls
+git init
+git pullexam"repository code"
+ls
+echo"hjh">g1.txt
+git add .
+git commit-m "pulled to local"
+git branch
+git push origin master
+git remote add origin repository code
+git remote set-url origin "https://{token@repository}"
+git push origin master
+
+7
+git tag v1.0
+
+mkdir
+cd
+gedit
+git add .
+git commit-m"initial commit"
+git tag v1.0
+git tag
+git log
+o/p->(Head->b1, tag:v1.0)
+
+
+8
+git cherry-pick commit-id
+
+mkdir repoloc1
+cd repoloc1
+git init
+git clone "{repository code}"
+ls
+cd repo1
+ls
+git branch
+git checkout-b feature
+git log
+git checkout main
+echo"first commit to cherry pick">f1.txt
+git add .
+git commit-m "first upload"
+git log
+git checkout feature
+git cherry-pick commit of git log
+git log
+git remote set-url origin "https://{token@repository}"
+git push origin feature
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+9
+git log :- indicates all the history of contents in directory
+git show:- indicates the recent contents in directory
+{git show commit id:-indicates the information of the commit given}
+
+mkdir
+cd
+gedit f1.txt
+gedit f2.txt
+git add .
+git commit-m"file changed by name"
+git log 
+git show
+git show commit id
+
+
+
+
+
+12
+git revert commit-id:- need to delete the recent files created
+
+mkdir
+cd
+gedit f1.txt
+gedit f2.txt
+git add .
+git commit-m"final commit"
+git log
+git show
+git show commit id
+git revert commit id
+
+
+
+
+
+
+10
+git--author=<<Name>--since=<Date>/--after=<Date>
+
+mkdir repo2
+cd repo2
+git init
+git clone "{repository code}"
+ls
+cd"{repository name}"
+git branch
+git log
+echo "f1 added">f1.txt
+git add .
+git commit-m"f1 added"
+echo "f2 added">f2.txt
+git add .
+git commit-m "f2 added"
+echo "f3 added">f3.txt
+git add .
+git commit-m"f3 added"
+echo "f4 added">f4.txt
+git add .
+git commit-m"f4 added"
+echo"f4 added">f5.txt
+git add .
+git commit-m"f5 added"
+git checkot main
+git log
+git push origin main
+git remote set-url origin "https://{token@repository}"
+git push origin main
+git --author="Name"--since="2023-01-01"--until="2023-12-31"
+
+
+
+
+
+
+11
+git log-n :- any latest number of commits need to display
+
+mkdir repo2
+cd repo2
+git init
+git clone "{repository}"
+ls
+cd"{repository name}"
+git branch
+git log
+echo "f1 added">f1.txt
+git add .
+git commit-m"f1 added"
+echo "f2 added">f2.txt
+git add .
+git commit-m "f2 added"
+echo "f3 added">f3.txt
+git add .
+git commit-m"f3 added"
+echo "f4 added">f4.txt
+git add
+git commit-m"f4 added"
+echo"f4 added">f5.txt
+git add .
+git commit-m"f5 added"
+git checkot main
+git log
+git push origin main
+git remote set-url origin "https://{token@repository}"
+git push origin main
+git log -5
+
+
+
+
+
+
